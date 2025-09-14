@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 24 10% 95%; /* Pale Peach */
+    --foreground: 24 5% 20%; /* Charcoal */
+    --card: 24 10% 95%;
+    --card-foreground: 24 5% 20%;
+    --popover: 24 10% 95%;
+    --popover-foreground: 24 5% 20%;
+    --primary: 0 50% 65%; /* Soft Coral */
+    --primary-foreground: 24 5% 100%;
+    --secondary: 45 35% 92%; /* Soft Beige */
+    --secondary-foreground: 24 5% 20%;
+    --muted: 45 35% 88%;
+    --muted-foreground: 24 5% 45%;
+    --accent: 80 25% 60%; /* Muted Olive Green */
+    --accent-foreground: 24 5% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 24 10% 85%;
+    --input: 24 10% 85%;
+    --ring: 0 50% 65%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 24 5% 10%;
+    --foreground: 24 10% 95%;
+    --card: 24 5% 10%;
+    --card-foreground: 24 10% 95%;
+    --popover: 24 5% 10%;
+    --popover-foreground: 24 10% 95%;
+    --primary: 0 50% 65%;
+    --primary-foreground: 24 5% 100%;
+    --secondary: 45 35% 20%;
+    --secondary-foreground: 24 10% 95%;
+    --muted: 45 35% 25%;
+    --muted-foreground: 24 10% 65%;
+    --accent: 80 25% 60%;
+    --accent-foreground: 24 5% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 24 10% 20%;
+    --input: 24 10% 20%;
+    --ring: 0 50% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply scroll-smooth;
+  }
+}
